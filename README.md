@@ -1,6 +1,6 @@
-# Windblade Shrine site
+# Windblade: Draw Defense site
 
-Public pages for the Windblade Shrine game (GitHub Pages). Mirror of `site/` in the game repo `mizeryksennie-art/Windblade`; keep them identical.
+Public pages for the Windblade: Draw Defense game (GitHub Pages). Mirror of `site/` in the game repo `mizeryksennie-art/Windblade`; keep them identical.
 
 - `/` landing page (Google Play link once the game is public)
 - `/privacy/` privacy policy, generated from `src/legal/privacy-policy.md` and `src/data/legal.json` by `npm run store:privacy` in the game repo
